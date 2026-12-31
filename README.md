@@ -14,3 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hey, I'm Ashutosh Ghosh 👋
+
+**First-year B.Tech student | Exploring Software Development & Cloud Computing**
+
+I'm currently building my programming fundamentals and exploring how technology can solve real-world problems.
+
+- 💻 **Learning:** C++ and AWS fundamentals
+- 🚀 **Interested in:** Software development, cloud computing, and problem-solving
+- 🌱 **Current goal:** Learn by building practical projects and improving every day
+
+Always curious. Always learning. Ready to build.
+
